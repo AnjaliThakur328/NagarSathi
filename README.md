@@ -138,4 +138,22 @@ This project was developed as a practical application of frontend development, b
 ## ⚠️ Disclaimer
 
 NagarSathi is an independent educational civic-tech prototype. It is not an official government platform and does not directly forward complaints to government departments.
+## 📸 Project Screenshots
 
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Complaint Form
+![Complaint Form](screenshots/complaint-form.png)
+
+### 3. Location Picker
+![Location Picker](screenshots/location-picker.png)
+
+### 4. Public Complaints
+![Public Complaints](screenshots/public-complaints.png)
+
+### 5. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 6. Complaint Progress Timeline
+![Progress Timeline](screenshots/progress-timeline.png)
